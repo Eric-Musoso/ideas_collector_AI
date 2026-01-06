@@ -1,0 +1,5 @@
+{
+  "name": "Problem Signal Finder",
+  "description": "An AI agent that researches online communities to discover and validate problem signals for entrepreneurs.",
+  "requestFramePermissions": []
+}
